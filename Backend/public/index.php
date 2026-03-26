@@ -1,0 +1,8 @@
+<?php
+
+require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../app/Config/Paths.php';
+
+$paths = new Config\Paths();
+$app = Config\Services::codeigniter();
+$app->run();
